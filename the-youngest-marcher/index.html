@@ -336,6 +336,24 @@
             cursor: pointer;
         }
 
+        .menu-divider {
+            width: 100%;
+            height: 1px;
+            background: #e2e8f0;
+            margin: 1rem 0;
+        }
+
+        .menu-item.home-link {
+            color: var(--accent) !important;
+            border: 2px solid var(--accent);
+            margin-top: 1rem;
+        }
+
+        .menu-item.home-link:hover {
+            background: var(--accent);
+            color: white !important;
+        }
+
         /* Fill in the Blanks Styles */
         .blank-container {
             display: flex;
@@ -717,6 +735,8 @@
             <div class="menu-item" onclick="goToSlide(0)">Vocabulary</div>
             <div class="menu-item" onclick="goToSlide(9)">Guess the word</div>
             <div class="menu-item" onclick="goToSlide(18)">Fill in the blanks</div>
+            <div class="menu-divider"></div>
+            <div class="menu-item home-link" onclick="window.location.href='../index.html'">🏠 Volver al Inicio</div>
         </div>
     </div>
 
